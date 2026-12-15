@@ -1,0 +1,7 @@
+requests
+pydantic
+matplotlib
+flask
+pytest
+ruff
+bandit
