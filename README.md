@@ -11,7 +11,7 @@
 | PS1 Q4 | Most complex Python code | [SmartTransit AI](https://github.com/thabitha2505/AI-Driven-Public-Transport-Optimization-System) |
 | PS1 Q5 | Most complex database code | [`ps1/q5_database_sample`](ps1/q5_database_sample) |
 | PS2 | LLM chatbot architecture and vector databases | [`ps2`](ps2) |
-| PS3 | Project I'm proud of | [CodeGuard](https://github.com/thabitha2505/Codeguard_Security_Pipeline) – see [`ps3`](ps3) |
+| PS3 | Project I'm proud of | [CodeGuard](https://github.com/thabitha2505/Codeguard_Security_Pipeline/tree/main) – see [`ps3`](ps3) |
 
 ---
 
