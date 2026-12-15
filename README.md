@@ -45,7 +45,8 @@ stores title, author and publication year in `books.db`, and prints them as a ta
 - Each record is validated (pydantic) before it is saved; bad records are skipped and logged.
 - `UNIQUE(title, author)` + `INSERT OR IGNORE` make re-runs safe – no duplicates.
 
-<!-- add a screenshot of the output here -->
+<img width="857" height="382" alt="fetched_data" src="https://github.com/user-attachments/assets/971fbfa0-e3ed-41d0-b8b2-77c6b4d53f1b" />
+
 
 ## PS1 Q2 – Student scores → average → bar chart
 
@@ -78,6 +79,9 @@ and reason for every skipped row. The sample CSV has bad rows on purpose
 - All inserts run in one transaction.
 - Handles Excel's BOM, header case differences, and quoted commas.
 
+<img width="859" height="185" alt="student_validation" src="https://github.com/user-attachments/assets/7d48080f-bc49-4c5e-b4a4-c626885c2781" />
+
+
 ## PS1 Q4 – Most complex Python code
 
 **[SmartTransit AI](https://github.com/thabitha2505/AI-Driven-Public-Transport-Optimization-System)** –
@@ -94,6 +98,8 @@ An online-store schema with constraints, indexes, a view, 7 reporting queries an
 transactional order flow. Details in [its README](ps1/q5_database_sample/README.md).
 My production database work (PostgreSQL + TypeORM) is client code under NDA, so this
 sample shows the same patterns with fake data.
+
+<img width="913" height="689" alt="database_output" src="https://github.com/user-attachments/assets/db70e521-4156-4b14-aab4-d595172f440a" />
 
 ---
 
