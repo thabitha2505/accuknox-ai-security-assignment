@@ -1,0 +1,54 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Thabitha",
+      "score": 88
+    },
+    {
+      "id": 2,
+      "name": "Arul",
+      "score": 72
+    },
+    {
+      "id": 3,
+      "name": "Priya",
+      "score": 95
+    },
+    {
+      "id": 4,
+      "name": "Karthik",
+      "score": 64
+    },
+    {
+      "id": 5,
+      "name": "Divya",
+      "score": 81
+    },
+    {
+      "id": 6,
+      "name": "Arjun",
+      "score": 57
+    },
+    {
+      "id": 7,
+      "name": "Myna",
+      "score": 90
+    },
+    {
+      "id": 8,
+      "name": "Vikram",
+      "score": 76
+    },
+    {
+      "id": 9,
+      "name": "Sneha",
+      "score": 69
+    },
+    {
+      "id": 10,
+      "name": "Naveen",
+      "score": 84
+    }
+  ]
+}

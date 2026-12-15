@@ -1,0 +1,10 @@
+line-length = 100
+target-version = "py310"
+
+[lint]
+# E/F: errors, I: import order, B: common bugs, UP: modern syntax, S: security (bandit rules)
+select = ["E", "F", "I", "B", "UP", "S"]
+
+[lint.per-file-ignores]
+# tests: plain assert is how pytest works; imports come after the sys.path setup
+"ps1/tests/*.py" = ["S101", "E402"]
